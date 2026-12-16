@@ -1,0 +1,12 @@
+curl command:
+curl https://api.github.com/repos/nomulasravani18/mcino-Introduction-to-Git-and-GitHub
+
+Terminal output:
+{
+  "name": "mcino-Introduction-to-Git-and-GitHub",
+  "full_name": "nomulasravani18/mcino-Introduction-to-Git-and-GitHub",
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
