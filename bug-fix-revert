@@ -1,0 +1,22 @@
+curl command:
+curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls
+
+Terminal output:
+[
+  {
+    "title": "Bug fix - typo correction",
+    "state": "open",
+    "head": {
+      "label": "nomulasravani18:bug-fix-typo",
+      "repo": {
+        "full_name": "nomulasravani18/mcino-Introduction-to-Git-and-GitHub"
+      }
+    },
+    "base": {
+      "label": "ibm-developer-skills-network:main",
+      "repo": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    }
+  }
+]
